@@ -18,3 +18,4 @@
 - 2026-11-27: OAuth usa authorization code con `state`, cookies `HttpOnly`/`SameSite=Lax` y `Secure` cuando `BASE_URL` es HTTPS; los IDs y secretos deben configurarse en el despliegue.
 - 2026-11-27: No se desplegó el servidor a un hosting externo porque no hay credenciales de cuenta; queda listo para `npm start` y para publicar en un plan gratuito de Node.
 - 2026-11-27: Prueba local del servidor OK: health, sesión anónima/autenticada, rechazo 401 sin sesión, subida, listado y descarga de archivo.
+- 2026-11-27: Proyecto subido a GitHub como público: `https://github.com/Pinguinofino/Stickers-para-Whatsapp`, rama `main`, commit inicial `3850184`.
