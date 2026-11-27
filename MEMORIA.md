@@ -28,3 +28,4 @@
 - 2026-11-27: Workflow `/.github/workflows/android.yml` compila `assembleDebug` en GitHub Actions con Java 17, SDK 36 y Gradle 8.10.2; se lanza con `workflow_dispatch` y sube el APK como artefacto.
 - 2026-11-27: `android-actions/setup-android@v3` falla en GitHub porque intenta instalar el paquete obsoleto `tools`; el workflow usa el SDK preinstalado del runner y busca `sdkmanager` dentro de `cmdline-tools`.
 - 2026-11-27: Primer GitHub Actions falló por errores de Kotlin ya presentes: `BuildConfig` desactivado, `ReproductorAudio.reproduir`, `ByteArray.isNullOrEmpty`, `return` en funciones de expresión y `startsWith` ambiguo; corregidos activando `buildFeatures.buildConfig` y ajustando esos puntos.
+- 2026-11-27: GitHub Actions run `45948406558` compiló y subió el artefacto `pixehub-android-debug` (`app-debug.apk`); el único dispositivo objetivo disponible en este proyecto sigue siendo Android.
