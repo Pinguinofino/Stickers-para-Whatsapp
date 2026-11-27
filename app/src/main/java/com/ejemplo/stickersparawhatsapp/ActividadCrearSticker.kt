@@ -17,8 +17,10 @@ class ActividadCrearSticker : Activity() {
     }
 
     override fun onCreate(estado: Bundle?) {
+        Ajustes.aplicarTema(this)
         super.onCreate(estado)
         setContentView(R.layout.actividad_crear)
+        Ajustes.aplicarInterfaz(this, findViewById(android.R.id.content))
 
         PermisosMultimedia.solicitar(
             this,

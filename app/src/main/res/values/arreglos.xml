@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="opciones_tema">
+        <item>Claro</item>
+        <item>Oscuro</item>
+        <item>Automático</item>
+    </string-array>
+    <string-array name="opciones_acento">
+        <item>Naranja</item>
+        <item>Azul</item>
+        <item>Verde</item>
+        <item>Morado</item>
+        <item>Rosa</item>
+        <item>Rojo</item>
+    </string-array>
+    <string-array name="opciones_tamano">
+        <item>Pequeño</item>
+        <item>Normal</item>
+        <item>Grande</item>
+    </string-array>
+    <string-array name="opciones_columnas">
+        <item>2 columnas</item>
+        <item>3 columnas</item>
+        <item>4 columnas</item>
+    </string-array>
+    <string-array name="opciones_calidad">
+        <item>Mejor disponible</item>
+        <item>Hasta 1080p</item>
+        <item>Hasta 720p</item>
+        <item>Solo audio</item>
+    </string-array>
+</resources>

@@ -7,6 +7,7 @@
     android:padding="24dp">
 
     <TextView
+        android:id="@+id/titulo_app"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="@string/nombre_app"
@@ -21,6 +22,49 @@
         android:text="@string/bienvenida"
         android:textColor="@color/texto_suave"
         android:textSize="15sp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/boton_navegador"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@drawable/fondo_boton"
+            android:minHeight="48dp"
+            android:text="@string/abrir_navegador"
+            android:textAllCaps="false"
+            android:textColor="@color/blanco"
+            android:textSize="13sp" />
+
+        <Button
+            android:id="@+id/boton_ajustes"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/fondo_boton"
+            android:minHeight="48dp"
+            android:text="@string/abrir_ajustes"
+            android:textAllCaps="false"
+            android:textColor="@color/blanco"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/boton_comunidad"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/fondo_boton"
+        android:minHeight="48dp"
+        android:text="@string/abrir_comunidad"
+        android:textAllCaps="false"
+        android:textColor="@color/blanco" />
 
     <Button
         android:id="@+id/boton_crear"

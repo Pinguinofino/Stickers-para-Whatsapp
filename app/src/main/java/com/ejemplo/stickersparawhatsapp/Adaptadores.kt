@@ -71,6 +71,7 @@ class AdaptadorPaquetes(
 
         vista.setOnClickListener { alAbrir(paquete) }
         boton.setOnClickListener { alAnadir(paquete) }
+        Ajustes.aplicarVista(vista)
         return vista
     }
 }
@@ -93,7 +94,7 @@ class AdaptadorStickers(
         imagen.setImageBitmap(CargadorImagenes.cargar(actividad, paquete.identifier, sticker.imageFileName))
         imagen.contentDescription = sticker.accessibilityText ?: sticker.emojis.firstOrNull() ?: sticker.imageFileName
 
-        val conAudio = !sticker.audioFileName.isNullOrEmpty()
+        val conAudio = !sticker.audioFileName.isNullOrEmpty() && Ajustes.mostrarAudio(actividad)
         vista.findViewById<TextView>(R.id.etiqueta_audio).apply {
             visibility = if (conAudio) View.VISIBLE else View.GONE
         }
@@ -120,6 +121,7 @@ class AdaptadorStickers(
             }
             actividad.startActivity(intencion)
         }
+        Ajustes.aplicarVista(vista)
         return vista
     }
 }

@@ -11,11 +11,27 @@ class ActividadPrincipal : Activity() {
 
     private var paquetes: List<StickerPack> = emptyList()
     private lateinit var adaptador: AdaptadorPaquetes
+    private var firmaAjustes: String = ""
 
     override fun onCreate(estado: Bundle?) {
+        Ajustes.aplicarTema(this)
         super.onCreate(estado)
         setContentView(R.layout.actividad_principal)
+        Ajustes.aplicarInterfaz(this, findViewById(android.R.id.content))
+        firmaAjustes = Ajustes.firma(this)
+        findViewById<android.widget.TextView>(R.id.titulo_app).text = Ajustes.nombre(this)
 
+        findViewById<Button>(R.id.boton_navegador).setOnClickListener {
+            startActivity(Intent(this, ActividadNavegador::class.java))
+        }
+        findViewById<Button>(R.id.boton_ajustes).setOnClickListener {
+            startActivity(Intent(this, ActividadAjustes::class.java))
+        }
+        findViewById<Button>(R.id.boton_comunidad).setOnClickListener {
+            val intencion = Intent(this, ActividadNavegador::class.java)
+                .putExtra(ActividadNavegador.EXTRA_URL, Ajustes.servidor(this))
+            startActivity(intencion)
+        }
         findViewById<Button>(R.id.boton_crear).setOnClickListener {
             startActivity(Intent(this, ActividadCrearSticker::class.java))
         }
@@ -52,6 +68,14 @@ class ActividadPrincipal : Activity() {
 
     override fun onResume() {
         super.onResume()
+        val actual = Ajustes.firma(this)
+        if (firmaAjustes.isNotEmpty() && actual != firmaAjustes) {
+            recreate()
+            return
+        }
+        firmaAjustes = actual
+        Ajustes.aplicarInterfaz(this, findViewById(android.R.id.content))
+        findViewById<android.widget.TextView>(R.id.titulo_app).text = Ajustes.nombre(this)
         cargarPaquetes()
     }
 

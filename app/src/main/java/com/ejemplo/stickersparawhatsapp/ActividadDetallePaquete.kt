@@ -18,8 +18,10 @@ class ActividadDetallePaquete : Activity() {
     private lateinit var botonAnadir: Button
 
     override fun onCreate(estado: Bundle?) {
+        Ajustes.aplicarTema(this)
         super.onCreate(estado)
         setContentView(R.layout.actividad_detalle)
+        Ajustes.aplicarInterfaz(this, findViewById(android.R.id.content))
 
         @Suppress("DEPRECATION")
         val recibido = intent.getParcelableExtra(EXTRA_PAQUETE) as? StickerPack
@@ -35,7 +37,11 @@ class ActividadDetallePaquete : Activity() {
             paquete.getStickers().size,
             paquete.publisher
         )
-        findViewById<GridView>(R.id.cuadricula_stickers).adapter = AdaptadorStickers(this, paquete)
+        findViewById<GridView>(R.id.cuadricula_stickers).apply {
+            columnWidth = 0
+            numColumns = Ajustes.columnas(this@ActividadDetallePaquete)
+            adapter = AdaptadorStickers(this@ActividadDetallePaquete, paquete)
+        }
 
         botonAnadir = findViewById(R.id.boton_anadir_detalle)
         botonAnadir.setOnClickListener { ExportadorWhatsApp.exportar(this, paquete) }

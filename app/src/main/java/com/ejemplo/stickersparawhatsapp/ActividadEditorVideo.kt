@@ -30,8 +30,10 @@ class ActividadEditorVideo : Activity() {
     private var preparado = false
 
     override fun onCreate(estado: Bundle?) {
+        Ajustes.aplicarTema(this)
         super.onCreate(estado)
         setContentView(R.layout.actividad_editor_video)
+        Ajustes.aplicarInterfaz(this, findViewById(android.R.id.content))
 
         ruta = intent.getStringExtra(EXTRA_ARCHIVO)?.takeIf { File(it).exists() }
         if (ruta == null) {

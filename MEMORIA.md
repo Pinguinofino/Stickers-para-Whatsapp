@@ -19,3 +19,10 @@
 - 2026-11-27: No se desplegó el servidor a un hosting externo porque no hay credenciales de cuenta; queda listo para `npm start` y para publicar en un plan gratuito de Node.
 - 2026-11-27: Prueba local del servidor OK: health, sesión anónima/autenticada, rechazo 401 sin sesión, subida, listado y descarga de archivo.
 - 2026-11-27: Proyecto subido a GitHub como público: `https://github.com/Pinguinofino/Stickers-para-Whatsapp`, rama `main`, commit inicial `3850184`.
+- 2026-11-27: Nombre visible de la app cambiado a `PixelHub`; `versionCode=2`, `versionName="1.1"`. El nombre se puede personalizar en Ajustes (la etiqueta del launcher sigue siendo el recurso `nombre_app`).
+- 2026-11-27: `Ajustes.kt` guarda preferencias en `SharedPreferences` (`pixelhub_ajustes`): tema claro/oscuro/auto, color de acento, tamaño de texto, columnas, etiqueta de audio, modo compacto, URL de inicio, calidad de yt-dlp, confirmación de descargas y servidor de comunidad.
+- 2026-11-27: `ActividadAjustes` aplica cambios con Guardar/Restablecer; `ActividadPrincipal` recrea la pantalla cuando cambian tema/acento/texto/columnas/audio/compacto.
+- 2026-11-27: `ActividadNavegador` usa WebView del marco, `DownloadManager` y acciones para enlaces: copiar, compartir, descargar y abrir en YouTube; el manifiesto registra esquema https para youtube.com, m.youtube.com y youtu.be.
+- 2026-11-27: yt-dlp no se empaqueta en el APK: `DescargadorVideo.kt` copia el comando `yt-dlp` según la calidad elegida y descarga la miniatura de YouTube; el vídeo de YouTube requiere un ejecutor externo.
+- 2026-11-27: Validación local OK: 18 XML, 7 activities declaradas, 125 recursos, referencias R y llaves balanceadas; `revisar_app` sigue sin estar disponible y no hay SDK/Gradle/AAPT2.
+- 2026-11-27: Workflow `/.github/workflows/android.yml` compila `assembleDebug` en GitHub Actions con Java 17, SDK 36 y Gradle 8.10.2; se lanza con `workflow_dispatch` y sube el APK como artefacto.

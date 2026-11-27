@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="nombre_app">Stickers para Whatsapp</string>
-    <string name="bienvenida">Elige un paquete y añádelo a WhatsApp para usarlo en tus chats.</string>
+    <string name="nombre_app">PixelHub</string>
+    <string name="bienvenida">Crea, importa y comparte stickers; explora la web y guarda lo que necesites desde un solo lugar.</string>
     <string name="titulo_paquetes">Paquetes de stickers</string>
     <string name="detalle_paquete">%1$d stickers · %2$s</string>
     <string name="anadir">Añadir a WhatsApp</string>
@@ -62,4 +62,43 @@
     <string name="paquete_exportado">Paquete exportado</string>
     <string name="paquete_no_exportado">No se pudo exportar el paquete.</string>
     <string name="compartir_paquete">Compartir paquete de stickers</string>
+    <string name="abrir_ajustes">Ajustes</string>
+    <string name="abrir_navegador">Navegador</string>
+    <string name="abrir_comunidad">Comunidad</string>
+    <string name="titulo_ajustes">Personalización</string>
+    <string name="ajustes_ayuda">Cambia la identidad, los colores y el comportamiento de la app. Los cambios se guardan al pulsar Guardar.</string>
+    <string name="nombre_visible">Nombre visible</string>
+    <string name="tema">Tema</string>
+    <string name="color_acento">Color de acento</string>
+    <string name="tamano_texto">Tamaño del texto</string>
+    <string name="columnas_stickers">Columnas de stickers</string>
+    <string name="mostrar_audio">Mostrar etiqueta de audio</string>
+    <string name="modo_compacto">Modo compacto</string>
+    <string name="url_inicio">Página de inicio</string>
+    <string name="calidad_descarga">Calidad de yt-dlp</string>
+    <string name="confirmar_descargas">Confirmar descargas</string>
+    <string name="servidor_comunidad">Servidor de la comunidad</string>
+    <string name="guardar_ajustes">Guardar ajustes</string>
+    <string name="restablecer_ajustes">Restablecer</string>
+    <string name="ajustes_guardados">Ajustes guardados</string>
+    <string name="ajustes_restablecidos">Ajustes restablecidos</string>
+    <string name="titulo_navegador">Navegador</string>
+    <string name="direccion_web">Dirección web</string>
+    <string name="ir">Ir</string>
+    <string name="copiar_enlace">Copiar enlace</string>
+    <string name="compartir_enlace">Compartir enlace</string>
+    <string name="descargar">Descargar</string>
+    <string name="enlace_copiado">Enlace copiado</string>
+    <string name="comando_copiado">Comando de yt-dlp copiado</string>
+    <string name="descarga_iniciada">Descarga iniciada</string>
+    <string name="descarga_no_disponible">No se pudo iniciar la descarga.</string>
+    <string name="url_no_valida">Introduce una dirección http o https.</string>
+    <string name="youtube_acciones">Acciones para YouTube</string>
+    <string name="youtube_miniatura">Descargar miniatura</string>
+    <string name="youtube_comando">Copiar comando yt-dlp</string>
+    <string name="youtube_compartir">Compartir enlace</string>
+    <string name="youtube_abrir">Abrir en YouTube</string>
+    <string name="confirmar_descarga_titulo">Descargar archivo</string>
+    <string name="confirmar_descarga_mensaje">¿Descargar %1$s?</string>
+    <string name="descargar_con_otra_app">Descargar con otra app</string>
 </resources>

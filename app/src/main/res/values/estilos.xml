@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="Tema.Hefesto" parent="@android:style/Theme.Material.Light.NoActionBar">
+    <style name="TemaClaro" parent="@android:style/Theme.Material.Light.NoActionBar">
         <item name="android:colorPrimary">@color/naranja</item>
         <item name="android:colorPrimaryDark">@color/hierro</item>
         <item name="android:colorAccent">@color/naranja</item>
@@ -9,4 +9,16 @@
         <item name="android:navigationBarColor">@color/hierro</item>
         <item name="android:windowLightStatusBar">false</item>
     </style>
+
+    <style name="TemaOscuro" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">@color/acento_naranja</item>
+        <item name="android:colorPrimaryDark">@color/fondo_oscuro</item>
+        <item name="android:colorAccent">@color/acento_naranja</item>
+        <item name="android:windowBackground">@color/fondo_oscuro</item>
+        <item name="android:statusBarColor">@color/fondo_oscuro</item>
+        <item name="android:navigationBarColor">@color/fondo_oscuro</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Tema.Hefesto" parent="@style/TemaClaro" />
 </resources>

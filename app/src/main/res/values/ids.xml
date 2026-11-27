@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="ajuste_texto_original" type="id" />
+    <item name="ajuste_padding_original" type="id" />
+</resources>

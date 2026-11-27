@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/crema"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/titulo_ajustes"
+            android:textColor="@color/hierro"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="@string/ajustes_ayuda"
+            android:textColor="@color/texto_suave"
+            android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="@string/nombre_visible"
+            android:textColor="@color/hierro"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/campo_nombre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/naranja"
+            android:inputType="text"
+            android:maxLines="1" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/tema"
+            android:textColor="@color/hierro"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/lista_tema"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:entries="@array/opciones_tema" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/color_acento"
+            android:textColor="@color/hierro"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/lista_acento"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:entries="@array/opciones_acento" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/tamano_texto"
+            android:textColor="@color/hierro"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/lista_tamano"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:entries="@array/opciones_tamano" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/columnas_stickers"
+            android:textColor="@color/hierro"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/lista_columnas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:entries="@array/opciones_columnas" />
+
+        <CheckBox
+            android:id="@+id/casilla_audio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="@string/mostrar_audio"
+            android:textColor="@color/hierro" />
+
+        <CheckBox
+            android:id="@+id/casilla_compacto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/modo_compacto"
+            android:textColor="@color/hierro" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/url_inicio"
+            android:textColor="@color/hierro"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/campo_url_inicio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textUri"
+            android:maxLines="1" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/calidad_descarga"
+            android:textColor="@color/hierro"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/lista_calidad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:entries="@array/opciones_calidad" />
+
+        <CheckBox
+            android:id="@+id/casilla_confirmar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="@string/confirmar_descargas"
+            android:textColor="@color/hierro" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/servidor_comunidad"
+            android:textColor="@color/hierro"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/campo_servidor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textUri"
+            android:maxLines="1" />
+
+        <Button
+            android:id="@+id/boton_guardar_ajustes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:background="@drawable/fondo_boton"
+            android:minHeight="48dp"
+            android:text="@string/guardar_ajustes"
+            android:textAllCaps="false"
+            android:textColor="@color/blanco" />
+
+        <Button
+            android:id="@+id/boton_restablecer_ajustes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/fondo_boton"
+            android:minHeight="48dp"
+            android:text="@string/restablecer_ajustes"
+            android:textAllCaps="false"
+            android:textColor="@color/blanco" />
+
+        <Button
+            android:id="@+id/boton_volver_ajustes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/fondo_boton"
+            android:minHeight="48dp"
+            android:text="@string/volver"
+            android:textAllCaps="false"
+            android:textColor="@color/blanco" />
+    </LinearLayout>
+</ScrollView>

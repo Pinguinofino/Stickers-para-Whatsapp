@@ -5,4 +5,13 @@
     <color name="naranja">#FF6A1F</color>
     <color name="texto_suave">#6B6F76</color>
     <color name="blanco">#FFFFFF</color>
+    <color name="acento_naranja">#FF6A1F</color>
+    <color name="acento_azul">#2E6FE8</color>
+    <color name="acento_verde">#2FA36B</color>
+    <color name="acento_morado">#8B5CF6</color>
+    <color name="acento_rosa">#EC4899</color>
+    <color name="acento_rojo">#E5484D</color>
+    <color name="fondo_oscuro">#12161A</color>
+    <color name="tarjeta_oscura">#1E242B</color>
+    <color name="texto_claro">#F5F7FA</color>
 </resources>

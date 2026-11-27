@@ -46,8 +46,10 @@ class ActividadEditorImagen : Activity() {
     private var indiceGrosor = 1
 
     override fun onCreate(estado: Bundle?) {
+        Ajustes.aplicarTema(this)
         super.onCreate(estado)
         setContentView(R.layout.actividad_editor_imagen)
+        Ajustes.aplicarInterfaz(this, findViewById(android.R.id.content))
 
         val ruta = intent.getStringExtra(EXTRA_ARCHIVO)
         val bitmap = ruta?.let { BitmapFactory.decodeFile(it) }
