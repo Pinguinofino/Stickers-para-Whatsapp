@@ -138,7 +138,7 @@ object RepositorioStickers {
 
         var nombreAudio: String? = null
         val archivoAudio: File?
-        if (!audio.isNullOrEmpty()) {
+        if (audio != null && audio.isNotEmpty()) {
             val extension = audioExtension?.takeIf { it.matches(Regex("[a-z0-9]{2,4}")) } ?: "m4a"
             nombreAudio = "a_$sello.$extension"
             archivoAudio = File(carpeta, nombreAudio)

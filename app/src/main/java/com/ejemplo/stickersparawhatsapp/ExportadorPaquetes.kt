@@ -15,7 +15,8 @@ import java.util.zip.ZipOutputStream
 
 object ExportadorPaquetes {
 
-    fun exportar(actividad: Activity, paquete: StickerPack): Boolean = try {
+    fun exportar(actividad: Activity, paquete: StickerPack): Boolean {
+        return try {
         val sello = System.currentTimeMillis()
         val identificador = paquete.identifier.replace(Regex("[^a-zA-Z0-9_-]"), "_").ifEmpty { "paquete" }
         val temporal = File(actividad.cacheDir, "exportando_$sello")
@@ -127,6 +128,7 @@ object ExportadorPaquetes {
     } catch (e: Exception) {
         Toast.makeText(actividad, R.string.paquete_no_exportado, Toast.LENGTH_SHORT).show()
         false
+    }
     }
 
     private fun leerArchivo(actividad: Activity, identificador: String, nombre: String): ByteArray? {

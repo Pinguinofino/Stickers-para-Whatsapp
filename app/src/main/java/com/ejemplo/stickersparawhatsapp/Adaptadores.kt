@@ -99,7 +99,7 @@ class AdaptadorStickers(
             visibility = if (conAudio) View.VISIBLE else View.GONE
         }
         vista.setOnClickListener {
-            if (conAudio) ReproductorAudio.reproduir(actividad, paquete.identifier, sticker)
+            if (conAudio) ReproductorAudio.reproducir(actividad, paquete.identifier, sticker)
         }
 
         val archivo = RepositorioStickers.abrirArchivo(actividad, paquete.identifier, sticker.imageFileName)

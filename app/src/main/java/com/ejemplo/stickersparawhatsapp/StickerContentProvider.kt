@@ -59,7 +59,8 @@ class StickerContentProvider : ContentProvider() {
 
     override fun onCreate(): Boolean {
         val context = context ?: return false
-        if (!AUTHORITY.startsWith(context.packageName)) {
+        val paquete = context.packageName as String
+        if (!AUTHORITY.startsWith(paquete)) {
             throw IllegalStateException("authority must start with package name: ${context.packageName}")
         }
 
