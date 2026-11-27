@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/crema"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/nombre_app"
+        android:textColor="@color/hierro"
+        android:textSize="30sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="@string/bienvenida"
+        android:textColor="@color/texto_suave"
+        android:textSize="15sp" />
+
+    <Button
+        android:id="@+id/boton_crear"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:background="@drawable/fondo_boton"
+        android:minHeight="48dp"
+        android:text="@string/crear_sticker"
+        android:textAllCaps="false"
+        android:textColor="@color/blanco" />
+
+    <Button
+        android:id="@+id/boton_importar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/fondo_boton"
+        android:minHeight="48dp"
+        android:text="@string/importar_modificar"
+        android:textAllCaps="false"
+        android:textColor="@color/blanco" />
+
+    <Button
+        android:id="@+id/boton_importar_paquete"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/fondo_boton"
+        android:minHeight="48dp"
+        android:text="@string/importar_paquete"
+        android:textAllCaps="false"
+        android:textColor="@color/blanco" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="22dp"
+        android:text="@string/titulo_paquetes"
+        android:textColor="@color/hierro"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <ListView
+        android:id="@+id/lista_paquetes"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="10dp"
+        android:layout_weight="1"
+        android:divider="@null"
+        android:dividerHeight="0dp" />
+</LinearLayout>

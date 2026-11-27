@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/fondo_tarjeta"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+    <ImageView
+        android:id="@+id/imagen_sticker"
+        android:layout_width="96dp"
+        android:layout_height="96dp"
+        android:scaleType="fitCenter" />
+
+    <TextView
+        android:id="@+id/etiqueta_audio"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:text="@string/audio_adjunto"
+        android:textColor="@color/texto_suave"
+        android:textSize="11sp"
+        android:visibility="gone" />
+
+    <Button
+        android:id="@+id/boton_editar_sticker"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:minHeight="32dp"
+        android:text="@string/editar"
+        android:textAllCaps="false"
+        android:textSize="11sp"
+        android:visibility="gone" />
+</LinearLayout>

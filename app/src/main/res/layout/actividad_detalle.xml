@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/crema"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <Button
+        android:id="@+id/boton_volver"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/fondo_boton"
+        android:minHeight="40dp"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:text="@string/volver"
+        android:textAllCaps="false"
+        android:textColor="@color/blanco"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/nombre_paquete_detalle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:textColor="@color/hierro"
+        android:textSize="26sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/detalle_paquete_detalle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:textColor="@color/texto_suave"
+        android:textSize="14sp" />
+
+    <Button
+        android:id="@+id/boton_anadir_detalle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/fondo_boton"
+        android:minHeight="48dp"
+        android:textAllCaps="false"
+        android:textColor="@color/blanco"
+        android:textSize="16sp" />
+
+    <Button
+        android:id="@+id/boton_exportar_paquete"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/fondo_boton"
+        android:minHeight="48dp"
+        android:text="@string/exportar_paquete"
+        android:textAllCaps="false"
+        android:textColor="@color/blanco"
+        android:textSize="16sp" />
+
+    <GridView
+        android:id="@+id/cuadricula_stickers"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="16dp"
+        android:layout_weight="1"
+        android:columnWidth="110dp"
+        android:gravity="center"
+        android:horizontalSpacing="10dp"
+        android:numColumns="3"
+        android:verticalSpacing="10dp" />
+</LinearLayout>

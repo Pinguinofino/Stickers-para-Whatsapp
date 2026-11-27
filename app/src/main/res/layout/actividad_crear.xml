@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/crema"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/crear_titulo"
+        android:textColor="@color/hierro"
+        android:textSize="26sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="@string/crear_ayuda"
+        android:textColor="@color/texto_suave"
+        android:textSize="14sp" />
+
+    <Button
+        android:id="@+id/boton_importar_imagen"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:background="@drawable/fondo_boton"
+        android:minHeight="48dp"
+        android:text="@string/importar_imagen"
+        android:textAllCaps="false"
+        android:textColor="@color/blanco" />
+
+    <Button
+        android:id="@+id/boton_importar_video"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/fondo_boton"
+        android:minHeight="48dp"
+        android:text="@string/importar_video"
+        android:textAllCaps="false"
+        android:textColor="@color/blanco" />
+
+    <Button
+        android:id="@+id/boton_permisos"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/fondo_tarjeta"
+        android:minHeight="48dp"
+        android:text="@string/permisos_multimedia"
+        android:textAllCaps="false"
+        android:textColor="@color/hierro" />
+</LinearLayout>
