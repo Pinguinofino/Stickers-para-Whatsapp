@@ -26,3 +26,4 @@
 - 2026-11-27: yt-dlp no se empaqueta en el APK: `DescargadorVideo.kt` copia el comando `yt-dlp` según la calidad elegida y descarga la miniatura de YouTube; el vídeo de YouTube requiere un ejecutor externo.
 - 2026-11-27: Validación local OK: 18 XML, 7 activities declaradas, 125 recursos, referencias R y llaves balanceadas; `revisar_app` sigue sin estar disponible y no hay SDK/Gradle/AAPT2.
 - 2026-11-27: Workflow `/.github/workflows/android.yml` compila `assembleDebug` en GitHub Actions con Java 17, SDK 36 y Gradle 8.10.2; se lanza con `workflow_dispatch` y sube el APK como artefacto.
+- 2026-11-27: `android-actions/setup-android@v3` falla en GitHub porque intenta instalar el paquete obsoleto `tools`; el workflow usa el SDK preinstalado del runner y busca `sdkmanager` dentro de `cmdline-tools`.
